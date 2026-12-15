@@ -15,11 +15,11 @@ omni launch --keypair ~/.config/solana/id.json --name "My Coin" --symbol MYC \
 Node 20 or newer.
 
 ```
-npm install -g github:Goydev/omni
+npm install -g github:Raw300DEV/omni
 omni --help
 ```
 
-Or as a library in your project: `npm install github:Goydev/omni`.
+Or as a library in your project: `npm install github:Raw300DEV/omni`.
 
 ## The CLI
 
