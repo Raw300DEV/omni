@@ -1,0 +1,28 @@
+{
+  "name": "omnilaunch",
+  "version": "0.1.0",
+  "description": "Launch a pump.fun coin whose creator fees are split across up to 8 chains and paid out in each chain's own coin. CLI + TypeScript library.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "omni": "dist/cli.js" },
+  "main": "dist/launch.js",
+  "types": "dist/launch.d.ts",
+  "exports": { ".": "./dist/launch.js" },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "node --test test/*.test.mjs",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@noble/curves": "2.4.0",
+    "@noble/hashes": "2.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "typescript": "5.9.3"
+  },
+  "homepage": "https://omnilaunchpad.fun",
+  "keywords": ["solana", "pump.fun", "launchpad", "fee sharing", "bitcoin", "ethereum", "cli"]
+}
