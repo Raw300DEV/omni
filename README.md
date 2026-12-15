@@ -102,7 +102,9 @@ One Solana transaction, signed by you and by the new coin's key:
 3. A memo records where each share pays out (`chain:bps:vault:recipient`), and a 0-SOL transfer tags the Omni registry address so the payout keeper finds the coin.
 4. Optionally, your dev buy.
 
-The Solana share goes straight to your Solana address. Each bridged share collects in a vault for that coin and chain. When a vault holds a full batch, the keeper bridges it to the chain's native coin at your address. If the bridge would cost more than 3%, the batch waits. Every payout has a receipt on Solana and on the destination chain: `https://omnilaunchpad.fun/receipts?mint=<your coin>`.
+Nobody claims by hand. The keeper claims each coin's fees automatically: every $100 accrued for the first $1,000, every $250 up to $6,000, then every $500. The Solana share goes straight to your Solana address. Each bridged share collects in a vault for that coin and chain. When a vault holds a full batch, the keeper bridges it to the chain's native coin at your address. If the bridge would cost more than 3%, the batch waits. Every payout has a receipt on Solana and on the destination chain: `https://omnilaunchpad.fun/receipts?mint=<your coin>`.
+
+The full version covers keys, custody, who can do what, costs and the FAQ: **[docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md)**.
 
 ## What runs where
 
