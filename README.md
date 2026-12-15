@@ -106,6 +106,10 @@ Nobody claims by hand. The keeper claims each coin's fees automatically: every $
 
 The full version covers keys, custody, who can do what, costs and the FAQ: **[docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md)**.
 
+## Public API
+
+Every Omni coin, split, claim and payout is readable as JSON, with no key and open to any website: `https://omnilaunchpad.fun/pad/index.json` and `/pad/<mint>.json`. The full reference is in **[docs/API.md](docs/API.md)**.
+
 ## What runs where
 
 - **On your machine:** building, simulating, signing and sending. Your key is never sent anywhere.
