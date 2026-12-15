@@ -62,15 +62,11 @@ export const CHAINS: ChainInfo[] = [
   { key: "bsc", name: "BNB Chain", coin: "BNB", tick: "BNB", kind: "evm", bridge: "near", feePct: 0.34, batchSol: 0.25 },
   { key: "base", name: "Base", coin: "ETH", tick: "BASE", kind: "evm", bridge: "near", feePct: 0.21, batchSol: 0.25, l2: true },
   { key: "hood", name: "Robinhood Chain", coin: "ETH", tick: "HOOD", kind: "evm", bridge: "near", feePct: 0.27, batchSol: 0.25, l2: true },
-  { key: "arb", name: "Arbitrum", coin: "ETH", tick: "ARB", kind: "evm", bridge: "near", feePct: 0.36, batchSol: 0.25, l2: true },
-  { key: "op", name: "Optimism", coin: "ETH", tick: "OP", kind: "evm", bridge: "near", feePct: 0.4, batchSol: 0.25, l2: true },
-  { key: "pol", name: "Polygon", coin: "POL", tick: "POL", kind: "evm", bridge: "near", feePct: 0.45, batchSol: 0.25, l2: true },
-  { key: "scroll", name: "Scroll", coin: "ETH", tick: "SCR", kind: "evm", bridge: "near", feePct: 0.41, batchSol: 0.25, l2: true },
 ];
 /** Block explorers for payout addresses and destination transactions. */
 export const EXPLORER: Record<string, string> = {
   btc: "https://mempool.space/", eth: "https://etherscan.io/", base: "https://basescan.org/", bsc: "https://bscscan.com/",
-  hood: "https://explorer.chain.robinhood.com/", arb: "https://arbiscan.io/", op: "https://optimistic.etherscan.io/", pol: "https://polygonscan.com/", scroll: "https://scrollscan.com/", hyperevm: "https://hyperevmscan.io/", elysium: "https://explorer.elysium.xyz/", sol: "https://solscan.io/",
+  hood: "https://explorer.chain.robinhood.com/", hyperevm: "https://hyperevmscan.io/", elysium: "https://explorer.elysium.xyz/", sol: "https://solscan.io/",
 };
 export const addrUrl = (chain: string, a: string): string => EXPLORER[chain] + (chain === "sol" ? "account/" : "address/") + a;
 export const chainByKey = (k: string): ChainInfo | undefined => CHAINS.find((c) => c.key === k);

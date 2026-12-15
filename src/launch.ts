@@ -20,7 +20,7 @@ export const OMNI_REGISTRY = "CHKJmUiYFEqbhkJSgewBCiTndivTVeEHFVnx8WavAZXW";
 export { CHAINS };
 
 export interface SplitInput {
-  /** Chain key: btc, eth, sol, hyperevm, elysium, bsc, base, hood, arb, op, pol, scroll. */
+  /** Chain key: btc, eth, sol, hyperevm, elysium, bsc, base, hood. */
   chain: string;
   /** Share in percent (may have decimals, e.g. 33.33). All shares must add up to 100. */
   pct: number;

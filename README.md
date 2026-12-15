@@ -86,10 +86,6 @@ console.log(r.mint, r.signature, r.links.receipts);
 | `bsc` | BNB Chain | BNB | bridged |
 | `base` | Base (L2) | ETH | bridged |
 | `hood` | Robinhood Chain (L2) | ETH | bridged |
-| `arb` | Arbitrum (L2) | ETH | bridged |
-| `op` | Optimism (L2) | ETH | bridged |
-| `pol` | Polygon (L2) | POL | bridged |
-| `scroll` | Scroll (L2) | ETH | bridged |
 
 `omni chains` prints the list with the current bridge cost estimates.
 

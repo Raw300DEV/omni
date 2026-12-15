@@ -1,6 +1,6 @@
 # How Omni works
 
-This document covers what happens when you launch, which keys exist, who can touch the creator fees, and how a payout reaches Bitcoin, Ethereum or any of the 12 chains. Where the chain enforces something, you don't have to trust us. Where it doesn't, this document says so.
+This document covers what happens when you launch, which keys exist, who can touch the creator fees, and how a payout reaches Bitcoin, Ethereum or any of the 8 chains. Where the chain enforces something, you don't have to trust us. Where it doesn't, this document says so.
 
 Also on the site: https://omnilaunchpad.fun/how
 
@@ -69,7 +69,6 @@ On a normal pump.fun coin, the creator has to come back, connect a wallet and cl
    - ETH on Ethereum or an L2
    - HYPE on HyperEVM
    - BNB on BNB Chain
-   - POL on Polygon
 4. Every payout gets **two public receipts**: the Solana transaction out of the vault, and the arrival on the other chain. Both are linked at `https://omnilaunchpad.fun/receipts?mint=<your coin>`.
 
 ## 6. Who can do what
